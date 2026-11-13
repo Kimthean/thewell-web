@@ -1,0 +1,126 @@
+@import 'tailwindcss';
+@import '@fontsource-variable/figtree';
+@import '@fontsource-variable/newsreader/opsz.css';
+@import '@fontsource-variable/newsreader/opsz-italic.css';
+
+/*
+ * Design system
+ * - Color 60/30/10: paper surface, ink text, brand cyan for actions, links,
+ *   and "active" states. Two exceptions set the page rhythm: one dark ink
+ *   band mid-page and the app's auth gradient on the final download section.
+ * - Type: major-third scale (×1.25) from a 19px body. Use only these sizes.
+ * - Space: sections 80px desktop / 56px mobile; 8px grid inside.
+ */
+/* Laptop windows with little height, e.g. 1366×768 with browser chrome. */
+@custom-variant short (@media (min-width: 64rem) and (max-height: 760px));
+
+@theme {
+  --font-sans: 'Figtree Variable', ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-serif: 'Newsreader Variable', ui-serif, Georgia, serif;
+
+  --color-brand: #0aaeef;
+  --color-brand-deep: #0a6f9c;
+  --color-ink: #1a1f24;
+  --color-ink-soft: #3a4047;
+  --color-muted: #565c63;
+  --color-paper: #f7f4ee;
+  --color-card: #fffdf9;
+  --color-line: rgb(26 31 36 / 0.12);
+  --color-well-1: #012433;
+  --color-well-2: #046b96;
+
+  --text-display: 4.25rem;
+  --text-display--line-height: 1.02;
+  --text-display--letter-spacing: -0.025em;
+  --text-display-sm: 2.75rem;
+  --text-display-sm--line-height: 1.05;
+  --text-display-sm--letter-spacing: -0.02em;
+
+  --text-title: 2.75rem;
+  --text-title--line-height: 1.08;
+  --text-title--letter-spacing: -0.015em;
+  --text-title-sm: 2.125rem;
+  --text-title-sm--line-height: 1.12;
+  --text-title-sm--letter-spacing: -0.01em;
+
+  --text-heading: 1.75rem;
+  --text-heading--line-height: 1.2;
+
+  --text-figure: 3.5rem;
+  --text-figure--line-height: 1;
+
+  --animate-strip: strip 80s linear infinite;
+  --animate-strip-reverse: strip 90s linear infinite reverse;
+
+  @keyframes strip {
+    to {
+      transform: translateX(-50%);
+    }
+  }
+}
+
+@layer base {
+  html {
+    font-size: 106.25%;
+    scroll-behavior: smooth;
+    scroll-padding-top: 5rem;
+  }
+
+  body {
+    @apply bg-paper font-sans text-ink antialiased;
+  }
+
+  h1,
+  h2,
+  h3 {
+    text-wrap: balance;
+  }
+
+  p {
+    text-wrap: pretty;
+  }
+
+  ::selection {
+    @apply bg-brand/25;
+  }
+
+  :focus-visible {
+    @apply outline-2 outline-offset-2 outline-brand;
+  }
+}
+
+/* Set by an inline script in <head>, so content stays visible without JS. */
+.js [data-reveal] {
+  transition:
+    opacity 700ms ease-out,
+    transform 700ms cubic-bezier(0.2, 0.7, 0.2, 1);
+  transition-delay: var(--reveal-delay, 0ms);
+}
+.js [data-reveal]:not([data-shown]) {
+  opacity: 0;
+  transform: translateY(24px);
+}
+.fan-card {
+  transition:
+    rotate 900ms cubic-bezier(0.2, 0.7, 0.2, 1) 350ms,
+    translate 900ms cubic-bezier(0.2, 0.7, 0.2, 1) 350ms;
+}
+.js [data-reveal]:not([data-shown]) .fan-card {
+  rotate: 0deg;
+  translate: 0 0;
+}
+@media (prefers-reduced-motion: reduce) {
+  .fan-card {
+    transition: none;
+  }
+  html {
+    scroll-behavior: auto;
+  }
+  .js [data-reveal] {
+    transition: none;
+  }
+  .js [data-reveal]:not([data-shown]) {
+    opacity: 1;
+    transform: none;
+  }
+}
