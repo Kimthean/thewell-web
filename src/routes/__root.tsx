@@ -8,6 +8,9 @@ import { useRevealOnScroll } from '#/lib/motion'
 import { SITE_NAME } from '#/lib/site'
 import appCss from '../styles.css?url'
 
+const UMAMI_URL = import.meta.env.VITE_UMAMI_URL?.trim().replace(/\/+$/, '')
+const UMAMI_WEBSITE_ID = import.meta.env.VITE_UMAMI_WEBSITE_ID?.trim()
+
 export const Route = createRootRoute({
   head: () => {
     return {
@@ -25,6 +28,10 @@ export const Route = createRootRoute({
         { rel: 'apple-touch-icon', href: '/apple-touch-icon.png?v=2' },
         { rel: 'manifest', href: '/site.webmanifest' },
       ],
+      scripts:
+        UMAMI_URL && UMAMI_WEBSITE_ID
+          ? [{ src: `${UMAMI_URL}/script.js`, defer: true, 'data-website-id': UMAMI_WEBSITE_ID }]
+          : [],
     }
   },
   shellComponent: RootDocument,
