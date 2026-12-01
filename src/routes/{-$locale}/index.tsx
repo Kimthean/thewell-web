@@ -61,7 +61,7 @@ function Hero() {
           <dl
             data-reveal suppressHydrationWarning
             style={delay(300)}
-            className="mt-10 grid max-w-2xl grid-cols-2 gap-x-6 gap-y-5 border-t border-line pt-6 sm:mt-12 sm:grid-cols-4 sm:pt-8"
+            className="mt-10 grid max-w-sm grid-cols-2 gap-x-6 gap-y-5 border-t border-line pt-6 sm:mt-12 sm:pt-8"
           >
             {STATS.map((stat) => (
               <Stat key={stat.key} value={stat.value} plus={stat.plus} compact={stat.compact} label={t.stats[stat.key]} />

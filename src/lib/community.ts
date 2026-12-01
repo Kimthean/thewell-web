@@ -5,13 +5,11 @@ export const SNAPSHOT_DATE = new Date(Date.UTC(2026, 10, 1))
 
 export const COUNTRIES = 203
 
-export type StatKey = 'believers' | 'countries' | 'views' | 'prayerRequests'
+export type StatKey = 'countries' | 'views'
 
 export const STATS: Array<{ key: StatKey; value: number; plus?: boolean; compact?: boolean }> = [
-  { key: 'believers', value: 89000, plus: true },
   { key: 'countries', value: COUNTRIES },
   { key: 'views', value: 7_200_000, compact: true },
-  { key: 'prayerRequests', value: 2700, plus: true },
 ]
 
 export type FeedItem = { id: number; username: string; likes: number; comments: number }
