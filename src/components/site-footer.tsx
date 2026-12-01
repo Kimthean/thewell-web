@@ -78,7 +78,7 @@ export function SiteFooter() {
                   </a>
                 </li>
                 <li>
-                  <a href="/child-safety" className={linkClass}>
+                  <a href="/csae-detection-and-prevention" className={linkClass}>
                     {t.footer.childSafety}
                   </a>
                 </li>

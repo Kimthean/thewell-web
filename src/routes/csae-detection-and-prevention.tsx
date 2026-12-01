@@ -86,12 +86,12 @@ const SECTIONS: Array<{ title: string; points: Array<{ label: string; body: stri
   },
 ]
 
-export const Route = createFileRoute('/child-safety')({
+export const Route = createFileRoute('/csae-detection-and-prevention')({
   head: () =>
     pageHead({
       title: `${TITLE} | theWell`,
       description: 'How theWell and Checkstep detect, remove, and report child sexual abuse and exploitation (CSAE) content.',
-      path: '/child-safety',
+      path: '/csae-detection-and-prevention',
     }),
   component: ChildSafetyPage,
 })
