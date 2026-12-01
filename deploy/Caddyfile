@@ -12,3 +12,7 @@
 	encode gzip zstd
 	reverse_proxy umami:3000
 }
+
+{$ROOT_ADDRESS} {
+	redir https://{$SITE_ADDRESS}{uri} permanent
+}

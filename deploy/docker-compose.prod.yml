@@ -52,6 +52,7 @@ services:
     environment:
       SITE_ADDRESS: ${SITE_ADDRESS}
       STATS_ADDRESS: ${STATS_ADDRESS}
+      ROOT_ADDRESS: ${ROOT_ADDRESS}
     ports:
       - '80:80'
       - '443:443'
