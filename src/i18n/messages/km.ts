@@ -49,6 +49,7 @@ const km: Messages = {
     contactUs: 'ទាក់ទងយើង',
     privacy: 'គោលការណ៍ឯកជនភាព',
     terms: 'លក្ខខណ្ឌប្រើប្រាស់',
+    childSafety: 'សុវត្ថិភាពកុមារ',
     social: 'theWell នៅលើបណ្ដាញសង្គម',
   },
   notFound: {

@@ -49,6 +49,7 @@ const pt: Messages = {
     contactUs: 'Fale conosco',
     privacy: 'Política de Privacidade',
     terms: 'Termos de Uso',
+    childSafety: 'Segurança infantil',
     social: 'theWell nas redes sociais',
   },
   notFound: {

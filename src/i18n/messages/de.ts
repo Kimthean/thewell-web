@@ -49,6 +49,7 @@ const de: Messages = {
     contactUs: 'Kontakt',
     privacy: 'Datenschutz',
     terms: 'Nutzungsbedingungen',
+    childSafety: 'Kinderschutz',
     social: 'theWell in sozialen Medien',
   },
   notFound: {

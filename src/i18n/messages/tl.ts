@@ -49,6 +49,7 @@ const tl: Messages = {
     contactUs: 'Makipag-ugnayan sa amin',
     privacy: 'Patakaran sa Privacy',
     terms: 'Mga Tuntunin ng Paggamit',
+    childSafety: 'Kaligtasan ng Bata',
     social: 'theWell sa social media',
   },
   notFound: {

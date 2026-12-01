@@ -51,6 +51,7 @@ const en = {
     contactUs: 'Contact us',
     privacy: 'Privacy Policy',
     terms: 'Terms of Use',
+    childSafety: 'Child Safety',
     social: 'theWell on social media',
   },
   notFound: {

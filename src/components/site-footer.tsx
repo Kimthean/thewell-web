@@ -77,6 +77,11 @@ export function SiteFooter() {
                     {t.footer.terms}
                   </a>
                 </li>
+                <li>
+                  <a href="/child-safety" className={linkClass}>
+                    {t.footer.childSafety}
+                  </a>
+                </li>
               </ul>
             </div>
           </div>

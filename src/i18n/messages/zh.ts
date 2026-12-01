@@ -47,6 +47,7 @@ const zh: Messages = {
     contactUs: '联系我们',
     privacy: '隐私政策',
     terms: '使用条款',
+    childSafety: '儿童安全',
     social: 'theWell 的社交媒体账号',
   },
   notFound: {
